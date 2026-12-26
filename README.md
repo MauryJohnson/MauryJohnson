@@ -8,7 +8,7 @@ I'm a **Software Engineer** with a background in full-stack development, backend
 - **Full-Stack Development:** React, Node.js, JavaScript, TypeScript, MERN/MEAN stacks
 - **Backend & Systems Engineering:** Python, Rust, C++, Java, APIs, distributed systems
 - **Databases & Infrastructure:** MongoDB, SQL, Docker, Kubernetes, Azure, CI/CD
-- **Artificial Intelligence:** Machine learning, intelligent automation, AI-assisted development
+- **Artificial Intelligence:** RAG, MCP, Machine learning, intelligent automation, AI-assisted development
 - **Financial Technology:** Algorithmic trading, real-time market data, financial systems
 
 🚀 **Featured Projects**
