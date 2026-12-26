@@ -13,7 +13,7 @@ I'm a **Software Engineer** with a background in full-stack development, backend
 
 🚀 **Featured Projects**
 - **[Topology Design Tool](https://maury-johnson.com/topology-designer)** — Enterprise network-topology visualization and workflow automation developed during my time at T-Mobile.
-- **[Optimal Frequency Trader](https://maury-johnson.com/optimal-trader/)** — Full-stack trading and market-data platform featuring distributed services, WebSockets, API integrations, and technical analysis.
+- **[Optimal Frequency Trader](https://maury-johnson.com/optimal-trader/?db=Coinbase&Ticker=BTC-USD&Interval=1d&Sim=false&Live=false&StartTime=09/22/2025%2012:00:00%20AM&EndTime=04/20/2026%2012:00:00%20AM)** — Full-stack trading and market-data platform featuring distributed services, WebSockets, API integrations, and technical analysis.
 
 📫 **Contact:** [mauryljohnsonii@gmail.com](mailto:mauryljohnsonii@gmail.com)
 
